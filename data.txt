@@ -1,0 +1,89 @@
+
+#baselines
+[
+	#tenant-a
+  { "tenant_id":"tenant-a", "patient_id": "pat_x", "metric": "systolic_bp",   "mean": 125.0, "stddev": 18.0, "threshold": 2.5 },
+  { "tenant_id":"tenant-a", "patient_id": "pat_x", "metric": "diastolic_bp",  "mean": 78.0,  "stddev": 10.0, "threshold": 2.5 },
+  { "tenant_id":"tenant-a", "patient_id": "pat_x", "metric": "heart_rate",    "mean": 72.0,  "stddev": 12.0, "threshold": 2.5 },
+  { "tenant_id":"tenant-a", "patient_id": "pat_x", "metric": "temperature",   "mean": 98.4,  "stddev": 0.7,  "threshold": 3.0 },
+
+  { "tenant_id":"tenant-a", "patient_id": "pat_y", "metric": "systolic_bp",   "mean": 118.0, "stddev": 15.0, "threshold": 2.5 },
+  { "tenant_id":"tenant-a", "patient_id": "pat_y", "metric": "diastolic_bp",  "mean": 76.0,  "stddev": 9.0,  "threshold": 2.5 },
+  { "tenant_id":"tenant-a", "patient_id": "pat_y", "metric": "heart_rate",    "mean": 70.0,  "stddev": 10.0, "threshold": 2.5 },
+  { "tenant_id":"tenant-a", "patient_id": "pat_y", "metric": "temperature",   "mean": 98.1,  "stddev": 0.6,  "threshold": 3.0 }
+	
+	#tenant-b
+  { "tenant_id":"tenant-b", "patient_id": "pat_y", "metric": "systolic_bp",   "mean": 110.0, "stddev": 14.0, "threshold": 2.5 },
+  { "tenant_id":"tenant-b", "patient_id": "pat_y", "metric": "diastolic_bp",  "mean": 72.0,  "stddev": 8.0,  "threshold": 2.5 },
+  { "tenant_id":"tenant-b", "patient_id": "pat_y", "metric": "heart_rate",    "mean": 74.0,  "stddev": 13.0, "threshold": 2.5 },
+  { "tenant_id":"tenant-b", "patient_id": "pat_y", "metric": "temperature",   "mean": 98.3,  "stddev": 0.5,  "threshold": 3.0 },
+
+  { "tenant_id":"tenant-b", "patient_id": "pat_z", "metric": "systolic_bp",   "mean": 120.0, "stddev": 17.0, "threshold": 2.5 },
+  { "tenant_id":"tenant-b", "patient_id": "pat_z", "metric": "diastolic_bp",  "mean": 75.0,  "stddev": 9.0,  "threshold": 2.5 },
+  { "tenant_id":"tenant-b", "patient_id": "pat_z", "metric": "heart_rate",    "mean": 68.0,  "stddev": 11.0, "threshold": 2.5 },
+  { "tenant_id":"tenant-b", "patient_id": "pat_z", "metric": "temperature",   "mean": 98.6,  "stddev": 0.6,  "threshold": 3.0 },
+  { "tenant_id":"tenant-b", "patient_id": "pat_z", "metric": "temperature",   "mean": 98.6,  "stddev": -1,  "threshold": 3.0 }
+
+]
+
+#readings
+[
+    #tenant-a, pat_x
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"systolic_bp","value":128,"timestamp":"2025-10-27T08:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"systolic_bp","value":130,"timestamp":"2025-10-27T12:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"systolic_bp","value":175,"timestamp":"2025-10-27T16:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"diastolic_bp","value":80,"timestamp":"2025-10-27T08:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"diastolic_bp","value":82,"timestamp":"2025-10-27T12:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"diastolic_bp","value":115,"timestamp":"2025-10-27T16:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"heart_rate","value":68,"timestamp":"2025-10-27T08:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"heart_rate","value":74,"timestamp":"2025-10-27T12:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"heart_rate","value":122,"timestamp":"2025-10-27T16:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"temperature","value":98.2,"timestamp":"2025-10-27T08:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"temperature","value":98.6,"timestamp":"2025-10-27T12:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"temperature","value":101.4,"timestamp":"2025-10-27T16:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_x","metric":"systolic_bp","value":175,"timestamp":"2025-10-27T16:00:00Z"},
+
+    #tenant-a, pat_y
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"systolic_bp","value":120,"timestamp":"2025-10-26T08:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"systolic_bp","value":118,"timestamp":"2025-10-26T12:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"systolic_bp","value":160,"timestamp":"2025-10-26T16:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"diastolic_bp","value":77,"timestamp":"2025-10-26T08:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"diastolic_bp","value":75,"timestamp":"2025-10-26T12:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"diastolic_bp","value":110,"timestamp":"2025-10-26T16:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"heart_rate","value":65,"timestamp":"2025-10-26T08:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"heart_rate","value":68,"timestamp":"2025-10-26T12:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"heart_rate","value":105,"timestamp":"2025-10-26T16:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"temperature","value":97.8,"timestamp":"2025-10-26T08:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"temperature","value":98.0,"timestamp":"2025-10-26T12:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"temperature","value":100.9,"timestamp":"2025-10-26T16:00:00Z"},
+    {"tenant_id":"tenant-a","patient_id":"pat_y","metric":"systolic_bp","value":160,"timestamp":"2025-10-26T16:00:00Z"}
+
+    # tenant-b : pat_y
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"systolic_bp","value":110,"timestamp":"2025-10-27T08:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"systolic_bp","value":112,"timestamp":"2025-10-27T12:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"systolic_bp","value":145,"timestamp":"2025-10-27T16:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"diastolic_bp","value":70,"timestamp":"2025-10-27T08:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"diastolic_bp","value":72,"timestamp":"2025-10-27T12:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"diastolic_bp","value":95,"timestamp":"2025-10-27T16:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"heart_rate","value":72,"timestamp":"2025-10-27T08:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"heart_rate","value":75,"timestamp":"2025-10-27T12:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"heart_rate","value":130,"timestamp":"2025-10-27T16:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"temperature","value":98.1,"timestamp":"2025-10-27T08:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"temperature","value":98.3,"timestamp":"2025-10-27T12:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_y","metric":"temperature","value":102.4,"timestamp":"2025-10-27T16:00:00Z"},
+
+    # tenant-b : pat_z
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"systolic_bp","value":118,"timestamp":"2025-10-25T08:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"systolic_bp","value":122,"timestamp":"2025-10-25T12:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"systolic_bp","value":166,"timestamp":"2025-10-25T16:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"diastolic_bp","value":74,"timestamp":"2025-10-25T08:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"diastolic_bp","value":76,"timestamp":"2025-10-25T12:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"diastolic_bp","value":112,"timestamp":"2025-10-25T16:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"heart_rate","value":66,"timestamp":"2025-10-25T08:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"heart_rate","value":70,"timestamp":"2025-10-25T12:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"heart_rate","value":128,"timestamp":"2025-10-25T16:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"temperature","value":98.4,"timestamp":"2025-10-25T08:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"temperature","value":98.7,"timestamp":"2025-10-25T12:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"temperature","value":101.9,"timestamp":"2025-10-25T16:00:00Z"},
+    {"tenant_id":"tenant-b","patient_id":"pat_z","metric":"heart_rate","value":128,"timestamp":"2025-10-25T16:00:00Z"},
+]
